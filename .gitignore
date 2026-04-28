@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment — never commit real tokens
+.env
+.env.local
+.env.*.local
+
+# Generated assets (in-memory, recreated on run)
+public/assets/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
