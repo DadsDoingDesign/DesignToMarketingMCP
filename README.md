@@ -35,23 +35,20 @@ You should get a 200 response. If not, Figma MCP is not running — fully quit a
 
 ## Setup (one time)
 
-### 1. Install dependencies
-
 ```bash
+git clone https://github.com/DadsDoingDesign/DesignToMarketingMCP.git
+cd DesignToMarketingMCP
 npm install
-```
-
-### 2. Start the server
-
-```bash
+cp .env.example .env
+# Add FIGMA_ACCESS_TOKEN to .env (your own token)
 npm run dev
 ```
 
 The app runs at `http://localhost:3000` (or `3001` if 3000 is in use — check the terminal output).
 
-The MCP endpoint is at: `http://localhost:3000/api/mcp`
+**Get your Figma token:** figma.com → Account Settings → Personal Access Tokens → create one with **File content (read)** scope. Paste it into `.env` as `FIGMA_ACCESS_TOKEN="fig_..."`.
 
-### 3. Connect your AI tool
+### Connect your AI tool
 
 Add this to your **Claude Desktop / Windsurf / Cursor MCP config file**:
 
